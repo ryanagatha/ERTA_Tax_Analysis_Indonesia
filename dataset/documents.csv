@@ -1,0 +1,61 @@
+id,filename,company_name,ticker,sector,has_toc,has_md
+1,LK Audit PT Andira Agro Tbk 2023.pdf,PT Andira Agro Tbk,ANDI,palm_oil,True,True
+2,PT ABM Investama Tbk (ABMM).pdf,PT ABM Investama Tbk,ABMM,coal_mining,True,True
+3,PT Adaro Energy Indonesia Tbk (ADRO).pdf,PT Adaro Energy Indonesia Tbk,ADRO,coal_mining,True,True
+4,PT Astra Agro Lestari Tbk (AALI).pdf,PT Astra Agro Lestari Tbk,AALI,palm_oil,True,True
+5,PT Atlas Resources Tbk (ARII).pdf,PT Atlas Resources Tbk,ARII,coal_mining,True,True
+6,PT Austindo Nusantara Jaya Tbk (ANJT).pdf,PT Austindo Nusantara Jaya Tbk,ANJT,palm_oil,True,True
+7,PT Bakrie Sumatera Plantations Tbk (UNSP).pdf,PT Bakrie Sumatera Plantations Tbk,UNSP,palm_oil,True,True
+8,PT Baramulti Suksessarana Tbk (BSSR).pdf,PT Baramulti Suksessarana Tbk,BSSR,coal_mining,True,True
+9,PT Bayan Resources Tbk (BYAN).pdf,PT Bayan Resources Tbk,BYAN,coal_mining,True,True
+10,PT Black Diamond Resources Tbk (COAL).pdf,PT Black Diamond Resources Tbk,COAL,coal_mining,True,True
+11,PT Bukit Asam Tbk (PTBA).pdf,PT Bukit Asam Tbk,PTBA,coal_mining,True,True
+12,PT Bumi Resources Tbk (BUMI).pdf,PT Bumi Resources Tbk,BUMI,coal_mining,True,True
+13,PT Cisadane Sawit Raya Tbk (CSRA).pdf,PT Cisadane Sawit Raya Tbk,CSRA,palm_oil,True,True
+14,PT Citra Borneo Utama Tbk (CBUT).pdf,PT Citra Borneo Utama Tbk,CBUT,palm_oil,True,True
+15,PT Darma Henwa Tbk (DEWA).pdf,PT Darma Henwa Tbk,DEWA,coal_mining,True,True
+16,PT Delta Dunia Makmur Tbk (DOID).pdf,PT Delta Dunia Makmur Tbk,DOID,coal_mining,True,True
+17,PT Dharma Satya Nusantara Tbk (DSNG).pdf,PT Dharma Satya Nusantara Tbk,DSNG,palm_oil,True,True
+18,PT Dian Swastatika Sentosa Tbk (DSSA).pdf,PT Dian Swastatika Sentosa Tbk,DSSA,coal_mining,True,True
+19,PT Duta Pertiwi Nusantara Tbk (DPNS).pdf,PT Duta Pertiwi Nusantara Tbk,DPNS,palm_oil,True,True
+20,PT Eagle High Plantations Tbk (BWPT).pdf,PT Eagle High Plantations Tbk,BWPT,palm_oil,True,True
+21,PT Exploitasi Energi Indonesia Tbk (CNKO).pdf,PT Exploitasi Energi Indonesia Tbk,CNKO,coal_mining,True,True
+22,PT FAP Agri Tbk (FAPA).pdf,PT FAP Agri Tbk,FAPA,palm_oil,True,True
+23,PT Garda Tujuh Buana Tbk (GTBO).pdf,PT Garda Tujuh Buana Tbk,GTBO,coal_mining,True,True
+24,PT Golden Eagle Energy Tbk (SMMT).pdf,PT Golden Eagle Energy Tbk,SMMT,coal_mining,True,True
+25,PT Golden Energy Mines Tbk (GEMS).pdf,PT Golden Energy Mines Tbk,GEMS,coal_mining,True,True
+26,PT Gozco Plantations Tbk (GZCO).pdf,PT Gozco Plantations Tbk,GZCO,palm_oil,True,True
+27,PT Harum Energy Tbk (HRUM).pdf,PT Harum Energy Tbk,HRUM,coal_mining,True,True
+28,PT Indika Energy Tbk (INDY).pdf,PT Indika Energy Tbk,INDY,coal_mining,True,True
+29,PT Indo Straits Tbk (PTIS).pdf,PT Indo Straits Tbk,PTIS,coal_mining,True,True
+30,PT Indo Tambangraya Megah Tbk (ITMG).pdf,PT Indo Tambangraya Megah Tbk,ITMG,coal_mining,True,True
+31,PT Jaya Agra Wattie Tbk (JAWA).pdf,PT Jaya Agra Wattie Tbk,JAWA,palm_oil,True,True
+32,PT Jhonlin Agro Raya Tbk (JARR).pdf,PT Jhonlin Agro Raya Tbk,JARR,palm_oil,True,True
+33,PT MNC Energy Investments Tbk (IATA).pdf,PT MNC Energy Investments Tbk,IATA,coal_mining,True,True
+34,PT Mahkota Group Tbk (MGRO).pdf,PT Mahkota Group Tbk,MGRO,palm_oil,True,True
+35,PT Methobi Karyatama Raya Tbk (MKTR).pdf,PT Methobi Karyatama Raya Tbk,MKTR,palm_oil,True,True
+36,PT Mitrabara Adiperdana Tbk (MBAP).pdf,PT Mitrabara Adiperdana Tbk,MBAP,coal_mining,True,True
+37,PT Nusantara Sawit Sejahtera Tbk (NSSS).pdf,PT Nusantara Sawit Sejahtera Tbk,NSSS,palm_oil,True,True
+38,PT PP London Sumatra Indonesia Tbk (LSIP).pdf,PT PP London Sumatra Indonesia Tbk,LSIP,palm_oil,True,True
+39,PT Palma Serasih Tbk (PSGO).pdf,PT Palma Serasih Tbk,PSGO,palm_oil,True,True
+40,PT Perdana Karya Perkasa Tbk (PKPK).pdf,PT Perdana Karya Perkasa Tbk,PKPK,coal_mining,True,True
+41,PT Petrindo Jaya Kreasi Tbk (CUAN).pdf,PT Petrindo Jaya Kreasi Tbk,CUAN,coal_mining,True,True
+42,PT Pinago Utama Tbk (PNGO).pdf,PT Pinago Utama Tbk,PNGO,palm_oil,True,True
+43,PT Pradiksi Gunatama Tbk (PGUN).pdf,PT Pradiksi Gunatama Tbk,PGUN,palm_oil,True,True
+44,PT Provident Investasi Bersama Tbk (PALM).pdf,PT Provident Investasi Bersama Tbk,PALM,palm_oil,True,True
+45,PT Pulau Subur Tbk (PTPS).pdf,PT Pulau Subur Tbk,PTPS,palm_oil,True,True
+46,PT RMK Energy Tbk (RMKE).pdf,PT RMK Energy Tbk,RMKE,coal_mining,True,True
+47,PT Resource Alam Indonesia Tbk (KKGI).pdf,PT Resource Alam Indonesia Tbk,KKGI,coal_mining,True,True
+48,PT Salim Ivomas Pratama Tbk (SIMP).pdf,PT Salim Ivomas Pratama Tbk,SIMP,palm_oil,True,True
+49,PT Samindo Resources Tbk (MYOH).pdf,PT Samindo Resources Tbk,MYOH,coal_mining,True,True
+50,PT Sampoerna Agro Tbk (SGRO).pdf,PT Sampoerna Agro Tbk,SGRO,palm_oil,True,True
+51,PT Sawit Sumbermas Sarana Tbk (SSMS).pdf,PT Sawit Sumbermas Sarana Tbk,SSMS,palm_oil,True,True
+52,PT Sumber Energi Andalan Tbk (ITMA).pdf,PT Sumber Energi Andalan Tbk,ITMA,coal_mining,True,True
+53,PT Sumber Global Energy Tbk (SGER).pdf,PT Sumber Global Energy Tbk,SGER,coal_mining,True,True
+54,PT Sumber Tani Agung Resources Tbk (STAA).pdf,PT Sumber Tani Agung Resources Tbk,STAA,palm_oil,True,True
+55,PT TBS Energi Utama Tbk (TOBA).pdf,PT TBS Energi Utama Tbk,TOBA,coal_mining,True,True
+56,PT Teladan Prima Agro Tbk (TLDN).pdf,PT Teladan Prima Agro Tbk,TLDN,palm_oil,True,True
+57,PT Triputra Agro Persada Tbk (TAPG).pdf,PT Triputra Agro Persada Tbk,TAPG,palm_oil,True,True
+58,PT Tunas Baru Lampung Tbk (TBLA).pdf,PT Tunas Baru Lampung Tbk,TBLA,palm_oil,True,True
+59,PT United Tractors Tbk (UNTR).pdf,PT United Tractors Tbk,UNTR,coal_mining,True,True
+60,PT Wilmar Cahaya Indonesia Tbk (CEKA).pdf,PT Wilmar Cahaya Indonesia Tbk,CEKA,palm_oil,True,True

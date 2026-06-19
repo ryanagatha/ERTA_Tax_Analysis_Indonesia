@@ -14,6 +14,22 @@ Each folder corresponds to a specific published study included in the SLR. Every
 
 ---
 
+## Dataset
+
+Structured data extracted from 60 annual financial statements (FY2023) from the Indonesia Stock Exchange (IDX):
+
+| File | Rows | Description |
+|------|------|-------------|
+| [`dataset/documents.csv`](./dataset/documents.csv) | 60 | Company metadata (ticker, sector) |
+| [`dataset/financial_rows.csv`](./dataset/financial_rows.csv) | 8,752 | Balance Sheet & Income Statement line items |
+| [`dataset/sections.csv`](./dataset/sections.csv) | 4,896 | CaLK (Notes to Financial Statements) section index |
+| [`dataset/section_content.csv`](./dataset/section_content.csv) | 4,896 | Full text content per CaLK section |
+| [`dataset/knowledge_base_pajak_sawit_batubara.xlsx`](./dataset/knowledge_base_pajak_sawit_batubara.xlsx) | 49 | Indonesian tax regulation knowledge base |
+
+**Sectors:** 30 Coal Mining + 30 Palm Oil — see [`dataset/README.md`](./dataset/README.md) for full schema and company list.
+
+---
+
 ## Paper Index
 
 | Folder | Title | Venue | Year |
