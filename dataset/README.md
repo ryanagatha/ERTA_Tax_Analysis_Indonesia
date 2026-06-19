@@ -1,4 +1,4 @@
-# Dataset: Structured Financial Statements of Indonesian Coal Mining and Palm Oil Companies (FY2023)
+# A structured database of Indonesian corporate financial statements with section-level and line-item embeddings: coal-mining and palm-oil plantation companies (2023)
 
 ## Overview
 
